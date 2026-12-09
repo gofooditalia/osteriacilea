@@ -81,6 +81,7 @@ Search Console (analisi 09/12/2026 sull'export 14/10–07/12)
 - [x] "trattoria" e "menu" in meta description/JSON-LD e nella sezione About (09/12/2026). Motivo: "trattoria cilea palermo" 136 impressioni / 1 clic, "menù osteria cilea" 174 impressioni / CTR 1,15%, e "trattoria" non compariva nel sito
 - [ ] Verso il 06/01/2027: nuovo export e confronto del CTR di quelle due query. Se non cambia, valutare il `<title>` (oggi "Osteria Cilea | Tradizione e Passione Siciliana a Palermo")
 - Gli export di Search Console si salvano nella root (`*-Performance-on-Search-*/`) e sono esclusi dal git
+- `public/sitemap.xml` è scritta a mano: quando cambiano i contenuti di una pagina, aggiornarne il `<lastmod>` (home 09/12/2026, privacy 15/10/2026)
 
 Pulizia
 - [x] Rimossi file residui (`stitch_home.html`, `menu-osteria-cilea.pdf`) e le 4 foto inutilizzate di `public/gallery/`
