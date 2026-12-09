@@ -23,3 +23,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# export di Google Search Console (dati, non codice)
+*-Performance-on-Search-*/
