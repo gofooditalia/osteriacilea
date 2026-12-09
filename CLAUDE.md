@@ -76,6 +76,12 @@ Contenuti / UX / accessibilità
 - [x] Link social con `aria-label` e `rel`; iframe mappa con `title`
 - [x] Dark mode su mobile verificata (15/10/2026): pulsanti outline oliva schiariti con `olive-light`
 
+Search Console (analisi 09/12/2026 sull'export 14/10–07/12)
+- Baseline: 181 clic, 5.737 impressioni, CTR 3,15%, posizione media 4,2, tutto sulla home. Ultimi 28 giorni 115 clic (+74% sui 28 precedenti). Il 97% dei clic viene da query col nome del locale, il 90% delle impressioni da mobile, il 97% dall'Italia. Le query generiche ("osteria palermo") stanno oltre la posizione 18: si lavorano sulla scheda Google, non sul sito
+- [x] "trattoria" e "menu" in meta description/JSON-LD e nella sezione About (09/12/2026). Motivo: "trattoria cilea palermo" 136 impressioni / 1 clic, "menù osteria cilea" 174 impressioni / CTR 1,15%, e "trattoria" non compariva nel sito
+- [ ] Verso il 06/01/2027: nuovo export e confronto del CTR di quelle due query. Se non cambia, valutare il `<title>` (oggi "Osteria Cilea | Tradizione e Passione Siciliana a Palermo")
+- Gli export di Search Console si salvano nella root (`*-Performance-on-Search-*/`) e sono esclusi dal git
+
 Pulizia
 - [x] Rimossi file residui (`stitch_home.html`, `menu-osteria-cilea.pdf`) e le 4 foto inutilizzate di `public/gallery/`
 - [x] README tipografia aggiornata
